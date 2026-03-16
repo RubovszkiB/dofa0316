@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LolCLI_V2", "LolCLI_V2\LolCLI_V2.csproj", "{D3E1507A-38A3-48A4-A597-F6335577FE99}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LolCLI_V2Tests", "LolCLI_V2Tests\LolCLI_V2Tests.csproj", "{BC54C7F2-064D-421D-A41A-C09DFD68181A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D3E1507A-38A3-48A4-A597-F6335577FE99}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3E1507A-38A3-48A4-A597-F6335577FE99}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3E1507A-38A3-48A4-A597-F6335577FE99}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3E1507A-38A3-48A4-A597-F6335577FE99}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BC54C7F2-064D-421D-A41A-C09DFD68181A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC54C7F2-064D-421D-A41A-C09DFD68181A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC54C7F2-064D-421D-A41A-C09DFD68181A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC54C7F2-064D-421D-A41A-C09DFD68181A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {125D3A47-3168-4645-8B54-4A0328AFA8DA}
+	EndGlobalSection
+EndGlobal
